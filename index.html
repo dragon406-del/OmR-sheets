@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OMR SHEET</title>
+  <style>
+    *{
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+    body{
+      padding: 20px;
+      border: 2px solid #000000;
+    }
+    header{
+      display: flex;
+      align-items: center
+      justify-content: center;
+      flex-direction: column;
+      gap: 3px;
+    }
+    h2{
+      color: #1E81DB;
+    }
+    .id{
+      background-color: #ECEAE7 ;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px grey;
+    }
+    .questions{
+      display: flex;
+      align-items: center
+      justify-content: center;
+      flex-direction: column;
+      gap: 10px;
+    }
+    h4{
+      margin-bottom: 5px;
+    }
+    h2{
+      position: relative;
+      top: 5px;
+      left: 10%;
+      margin-bottom: 20px;
+    }
+    .hh{
+      background-color: #000;
+      height: 3px;
+      margin-top: 10px;
+      margin-bottom: 10px;
+    }
+    .lasthr{
+      background-color: #000;
+      height: 3px;
+      margin: 10px;
+      margin-left: 20px;
+      margin-right: 20px;
+    }
+  .submit{
+    height: 30px;
+    width: 80px;
+    background-color: #F5B6FF;
+    margin-left: 110px;
+    margin-top: 10px;
+    border-radius: 5px;
+  }
+    .last{
+      display: flex;
+      align-items: center
+      justify-content: center;
+      flex-direction: column;
+      gap: 10px;
+    }
+    footer{
+      display: flex;
+      align-items: center
+      justify-content: center;
+      flex-direction: column;
+      gap: 10px;
+    }
+    footer>p{
+      margin-left: 25px;
+      color: #E41414;
+    }
+    a{
+      text-decoration: none;
+      color: #0015FF;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h2>OMR ANSWER SHEET</h2>
+    <div class="id">
+      <label for="name">Name:</label><input type="text" required/>
+      <label for="sl no."> Sl no.:</label><input type="text" required/>
+      <label for="date.">
+               Date:</label><input type="text" required/>
+    </div>
+  </header>
+  <hr class="hh">
+  <form>
+    <div class="questions">
+      <div>
+        <h4>Q-1: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choice" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choice" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choice" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choice" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-2: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choic" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choic" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choic" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choic" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-3: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choie" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choie" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choie" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choie" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-4: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choce" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choce" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choce" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choce" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-5: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="chice" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="chice" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="chice" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="chice" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-6: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="coice" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="coice" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="coice" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="coice" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-7: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="hoice" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="hoice" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="hoice" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="hoice" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-8: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choice1" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choice1" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choice1" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choice1" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-9: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choice2" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choice2" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choice2" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choice2" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-10: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choice3" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choice3" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choice3" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choice3" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-11: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choice4" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choice4" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choice4" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choice4" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-12: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choice5" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choice5" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choice5" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choice5" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-13: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choice6" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choice6" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choice6" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choice6" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-14: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choice7" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choice7" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choice7" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choice7" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-15: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choice8" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choice8" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choice8" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choice8" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-16: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choice9" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choice9" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choice9" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choice9" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-17: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choice0" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choice0" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choice0" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choice0" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-18: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choi" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choi" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choi" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choi" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-19: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="chce" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="chce" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="chce" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="chce" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-20: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="chce" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="chce" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="chce" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="chce" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-21: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="cho" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="cho" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="cho" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="cho" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-22: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="ice" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="ice" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="ice" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="ice" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-23: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="ch" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="ch" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="ch" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="ch" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-24: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="ce" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="ce" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="ce" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="ce" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-25: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="cce" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="cce" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="cce" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="cce" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-26: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="c" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="c" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="c" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="c" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-27: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="h" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="h" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="h" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="h" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-28: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="o" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="o" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="o" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="o" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-29: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="i" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="i" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="i" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="i" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-30: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="e" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="e" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="e" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="e" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-31: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choicea" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choicea" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choicea" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choicea" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-32: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choiceb" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choiceb" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choiceb" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choiceb" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-33: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choicec" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choicec" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choicec" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choicec" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-34: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choiced" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choiced" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choiced" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choiced" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-35: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choicee" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choicee" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choicee" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choicee" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-36: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choiceg" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choiceg" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choiceg" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choiceg" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-37: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choicef" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choicef" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choicef" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choicef" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-38: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choicel" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choicel" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choicel" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choicel" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-39: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choicek" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choicek" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choicek" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choicek" value="Option 3">
+      </div>
+      <hr>
+      <div>
+        <h4>Q-40: </h4>
+        <label for="A">A</label><input type="radio" id="option3" name="choices" value="Option 3">
+        <label for="B">B</label><input type="radio" id="option3" name="choices" value="Option 3">
+        <label for="C">C</label><input type="radio" id="option3" name="choices" value="Option 3">
+        <label for="D">D</label><input type="radio" id="option3" name="choices" value="Option 3">
+      </div>
+      <hr>
+      <input type="submit" class="submit"/>
+    </div>
+    <hr class="lasthr">
+    <footer>
+      <p>Follow all the guidance properly</p>
+      <div class="last">
+        <p>mob.:4884943003</p>
+        <p>abcd@gmail.com</p>
+        <p><a href="https://dragon406-del.github.io/The-Top-Secret-Website.-/"><u><b>you may check out</b></u></a></p>
+      </div>
+    </footer>
+  </form>
+</body>
+
+</html>
